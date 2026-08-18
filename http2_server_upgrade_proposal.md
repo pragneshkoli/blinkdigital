@@ -1,5 +1,5 @@
 # Executive Proposal: Upgrading Backend Infrastructure from HTTP/1 to HTTP/2
-**Prepared for:** Tracy (Owner & CEO)  
+**Prepared for:** Tracy
 **Objective:** Make driver dropoffs and pickups 2x faster, stop app connection drops on weak 4G/5G mobile signals, and modernize our Apache server network architecture with zero downtime and zero licensing costs.
 
 ---
